@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Lexipeli: Learn Greek</title>
+  <title>Lexipeli: Learn Greek — Home &amp; Privacy Policy</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -20,6 +20,19 @@
       padding: 32px;
       border-radius: 12px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    .about-box {
+      background-color: #eff6ff;
+      border-left: 4px solid #2563eb;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 28px;
+    }
+    .about-box h2 {
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+      color: #1e3a8a;
     }
     h1 {
       color: #1e3a8a;
@@ -53,10 +66,17 @@
 </head>
 <body>
   <div class="container">
+    <div class="about-box">
+      <h2>Lexipeli: Learn Greek</h2>
+      <p style="margin-bottom: 0;">
+        An offline-first Modern Greek vocabulary trainer featuring spaced repetition (SRS), definite article audio pronunciation, custom word creation, and an interactive Greek alphabet &amp; digraphs guide.
+      </p>
+    </div>
+
     <h1>Privacy Policy</h1>
     <div class="meta">
       <strong>App:</strong> Lexipeli: Learn Greek (<code>com.lexipeli.app</code>)<br>
-      <strong>Effective Date:</strong> November 14, 2026<br>
+      <strong>Effective Date:</strong> November 18, 2026<br>
       <strong>Developer Contact:</strong> <a href="mailto:lexipeli.apps@gmail.com">lexipeli.apps@gmail.com</a>
     </div>
 
@@ -66,52 +86,64 @@
 
     <h2>1. Information Stored Locally on Your Device</h2>
     <p>
-      All your vocabulary cards, custom-added words, Spaced Repetition System (SRS) memory levels, study streaks, and display preferences (such as color theme and text size) are stored locally on your device using an internal database and preferences storage.
+      All your vocabulary cards, custom-added words, Spaced Repetition System (SRS) memory levels, study streaks, and display preferences (such as color theme and text size) are stored locally on your device using an internal SQLite/Room database and preferences storage.
     </p>
 
     <h2>2. Optional Cloud Backup &amp; Sync</h2>
     <p>
-      The App operates offline by default ("Local Only"). If you voluntarily choose to enable Cloud Backup &amp; Sync in Settings, you provide an email address to associate your vocabulary backup and learning progress with your account. You can disconnect cloud sync at any time inside Settings.
+      The App operates offline by default ("Local Only"). If you voluntarily choose to enable Cloud Backup &amp; Sync in Settings, you provide an email address or sign in via Google Services to associate your vocabulary backup and learning progress with Google Cloud / Firebase storage. We only use this data to provide the backup and restore functionality for your own account and never sell or share it with third parties for marketing. You can disconnect cloud sync at any time inside Settings.
     </p>
 
     <h2>3. Automatically Collected Analytics &amp; Diagnostics</h2>
     <p>
-      To improve app stability, fix bugs, and understand general feature usage, we use third-party services provided by Google:
+      To improve app stability, fix bugs, and understand general feature usage, we use analytics and crash reporting services provided by Google:
     </p>
     <ul>
       <li><strong>Google Analytics for Firebase:</strong> Collects aggregated, anonymized usage statistics (such as screen views, session duration, device model, OS version, and general country/region).</li>
-      <li><strong>Firebase Crashlytics:</strong> Collects technical crash reports and stack traces if the app unexpectedly closes, helping us diagnose and resolve software defects.</li>
+      <li><strong>Firebase Crashlytics:</strong> Collects technical crash reports, device state information, and stack traces if the app unexpectedly closes, helping us diagnose and resolve software defects.</li>
     </ul>
     <p>
-      Audio pronunciation features rely on your device's built-in Android Text-to-Speech (TTS) engine.
+      Audio pronunciation features rely on your device's built-in Android Text-to-Speech (TTS) engine and operate without transmitting your personal data to external servers.
     </p>
 
-    <h2>4. In-App Purchases &amp; Third-Party Services</h2>
+    <h2>4. Advertising (Google AdMob)</h2>
     <p>
-      Optional vocabulary packs or upgrades offered in the App are processed securely through <strong>Google Play Billing</strong>. We do not collect, process, or store your credit card numbers or banking details.
+      Unless you purchase the optional "Remove Ads" upgrade, the App may display advertisements provided by <strong>Google AdMob</strong> (for example, interstitial ads between workout sessions).
     </p>
+    <ul>
+      <li>Google AdMob and its advertising partners may collect and process your device's <strong>Android Advertising ID (AD_ID)</strong>, IP address, coarse location, and app interaction data to deliver ads, limit ad frequency, prevent fraud, and (where permitted by your consent) personalize advertising.</li>
+      <li>You can opt out of personalized advertising or reset your Advertising ID at any time in your device's Android Settings (<em>Settings &rarr; Google &rarr; Ads</em>), or permanently disable all ads in the App via the "Remove Ads" purchase.</li>
+    </ul>
     <p>
-      For more information on how Google handles data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+      Learn more about how Google uses data for advertising in <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Privacy &amp; Terms</a>.
     </p>
 
-    <h2 id="data-deletion">5. Data Retention &amp; Deletion Requests</h2>
-    <p>You have full control over your data:</p>
+    <h2>5. In-App Purchases &amp; Third-Party Services</h2>
+    <p>
+      Optional vocabulary packs or ad-free upgrades offered in the App are processed securely through <strong>Google Play Billing</strong>. We do not collect, process, or store your credit card numbers or banking details.
+    </p>
+    <p>
+      For general information on how Google handles data across its services, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+    </p>
+
+    <h2 id="data-deletion">6. Data Retention, User Rights (GDPR) &amp; Deletion Requests</h2>
+    <p>You have full control over your personal data. Users in the European Economic Area (EEA), the UK, and worldwide have the right to access, correct, or request deletion of their personal data:</p>
     <ul>
       <li><strong>Local Data:</strong> You can delete all custom words and reset learning progress directly inside the App via <em>Settings &rarr; Reset Starter Words</em>, or by uninstalling the App from your device.</li>
       <li><strong>Cloud Sync Data:</strong> If you enabled Cloud Backup &amp; Sync and wish to permanently delete your synced backup data and email association, please send an email to <a href="mailto:lexipeli.apps@gmail.com?subject=Data%20Deletion%20Request">lexipeli.apps@gmail.com</a> with the subject line <em>"Data Deletion Request"</em> and specify the email address used for syncing. Your request will be processed within 7 business days.</li>
     </ul>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>7. Children's Privacy</h2>
     <p>
-      The App is a general educational tool for learning the Greek language and does not knowingly collect personal identifiable information from children under the age of 13. If you believe a child has provided personal data through Cloud Sync, please contact us so we can delete it promptly.
+      The App is a general educational tool for learning the Greek language and does not knowingly collect personal identifiable information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction). If you believe a child has provided personal data through Cloud Sync, please contact us so we can delete it promptly.
     </p>
 
-    <h2>7. Changes to This Privacy Policy</h2>
+    <h2>8. Changes to This Privacy Policy</h2>
     <p>
       We may update this Privacy Policy from time to time. Any updates will be reflected on this page with a revised effective date.
     </p>
 
-    <h2>8. Contact Us</h2>
+    <h2>9. Contact Us</h2>
     <p>
       If you have any questions or requests regarding this Privacy Policy, please contact us at:<br>
       <strong>Email:</strong> <a href="mailto:lexipeli.apps@gmail.com">lexipeli.apps@gmail.com</a>
